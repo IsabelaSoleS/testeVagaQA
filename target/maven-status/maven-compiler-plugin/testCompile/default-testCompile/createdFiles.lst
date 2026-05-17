@@ -1,0 +1,11 @@
+testeVagaQA\page\LoginPO.class
+testeVagaQA\page\CompraPO.class
+testeVagaQA\page\ContatoPO.class
+testeVagaQA\page\ProdutoPO.class
+testeVagaQA\test\BaseTest.class
+testeVagaQA\runner\Runner.class
+testeVagaQA\steps\CompraSteps.class
+testeVagaQA\steps\LoginSteps.class
+testeVagaQA\steps\ContatoSteps.class
+testeVagaQA\steps\ProdutoSteps.class
+testeVagaQA\page\BasePO.class
